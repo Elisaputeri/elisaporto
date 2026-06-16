@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Elisabeth Puteri | Portfolio Web + IoT</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="nav">
+                <span class="logo">Elisabeth Puteri</span>
+                <div class="nav-links">
+                    <a href="#about">Tentang</a>
+                    <a href="#tech">Tech Stack</a>
+                    <a href="#projects">Proyek</a>
+                    <a href="#contact">Kontak</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO / INTRO -->
+        <div class="hero">
+            <div class="container">
+                <h1>Elisabeth Puteri</h1>
+                <p class="tagline">Mahasiswa Teknik Informatika · Semester 6</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn">Lihat karyaku ↓</a>
+                    <a href="#contact" class="btn btn-outline">Hubungi aku</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- ABOUT ME -->
+        <div class="section" id="about">
+            <div class="container">
+                <h2 class="section-title">👋 Tentang Saya</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>Saya Elisabeth, mahasiswa Teknik Informatika semester 6 dengan fokus di pengembangan web. Saya terbiasa membangun website dari nol — mulai dari desain tampilan sampai ke database dan backend.</p>
+                        <p>Beberapa proyek yang sudah saya kerjakan: website UMKM desa, e-commerce fashion, aplikasi cuaca, dan sistem perpustakaan digital. Saya juga pernah mengerjakan proyek IoT berbasis ESP32 untuk penyiraman tanaman otomatis.</p>
+                        <p>Saya menggunakan React JS, Node JS, PHP, Python, dan MySQL untuk membangun solusi yang bermanfaat bagi orang lain.</p>
+                    </div>
+                    <div class="about-highlight">
+                        <div class="stat-box">
+                            <span class="stat-number">6+</span>
+                            <span class="stat-label">Proyek Selesai</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-number">3</span>
+                            <span class="stat-label">Deployment Klien</span>
+                        </div>
+                        <div class="stat-box">
+                            <span class="stat-number">IoT</span>
+                            <span class="stat-label">+ Web Fullstack</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- TECH STACK -->
+        <div class="section" id="tech">
+            <div class="container">
+                <h2 class="section-title">🛠️ Tech Stack yang Saya Gunakan</h2>
+                <div class="tech-categories">
+                    <div class="tech-category">
+                        <h3>Frontend</h3>
+                        <div class="tech-grid">
+                            <span class="tech-badge">React JS</span>
+                            <span class="tech-badge">JavaScript</span>
+                            <span class="tech-badge">HTML5</span>
+                            <span class="tech-badge">CSS3</span>
+                            <span class="tech-badge">Tailwind CSS</span>
+                        </div>
+                    </div>
+                    <div class="tech-category">
+                        <h3>Backend & Database</h3>
+                        <div class="tech-grid">
+                            <span class="tech-badge">Node JS</span>
+                            <span class="tech-badge">PHP</span>
+                            <span class="tech-badge">Python</span>
+                            <span class="tech-badge">MySQL</span>
+                            <span class="tech-badge">Supabase</span>
+                        </div>
+                    </div>
+                    <div class="tech-category">
+                        <h3>IoT & Hardware</h3>
+                        <div class="tech-grid">
+                            <span class="tech-badge">Arduino ESP32</span>
+                            <span class="tech-badge">Blynk</span>
+                            <span class="tech-badge">C++</span>
+                            <span class="tech-badge">Kalibrasi Sensor</span>
+                        </div>
+                    </div>
+                    <div class="tech-category">
+                        <h3>Tools & Lainnya</h3>
+                        <div class="tech-grid">
+                            <span class="tech-badge">Git & GitHub</span>
+                            <span class="tech-badge">REST API</span>
+                            <span class="tech-badge">VS Code</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PROJECTS -->
+        <div class="section" id="projects">
+            <div class="container">
+                <h2 class="section-title">📌 Proyek yang Saya Buat</h2>
+                <p class="click-hint">✨ Klik pada kartu proyek untuk melihat detail dan tampilan UI</p>
+                
+                <h3 class="group-title">🛍️ E-commerce & Solusi Bisnis</h3>
+                <div class="project-grid">
+                    <!-- 1. Fashioque E-commerce -->
+                    <div class="card" onclick="openProjectModal('ecommerce')">
+                        <div class="card-tag">🛒 FULL-STACK</div>
+                        <h3>Fashioque · E-commerce Fashion</h3>
+                        <p>Website fashion e-commerce dengan React JS, Node JS, dan MySQL.</p>
+                        <div class="star-point">🧩 Membuat halaman produk, keranjang belanja, dan form checkout.</div>
+                        <div class="star-point">✅ Data produk tersimpan di MySQL, API dibuat dengan Node JS.</div>
+                        <div class="tech-stack"><span class="tech">React JS</span><span class="tech">Node JS</span><span class="tech">MySQL</span><span class="tech">Express</span></div>
+                    </div>
+                    
+                    <!-- 2. UMKM Desa -->
+                    <div class="card" onclick="openProjectModal('msme')">
+                        <div class="card-tag">⭐ PROYEK KLIEN</div>
+                        <h3>UMKM Desa · KuloSnack</h3>
+                        <p>Website profil dan katalog produk untuk UMKM di desa.</p>
+                        <div class="star-point">🧩 Tantangan: jaringan desa lambat → buat website ringan.</div>
+                        <div class="star-point">📈 Hasil: UMKM jadi lebih dikenal warga sekitar.</div>
+                        <div class="tech-stack"><span class="tech">HTML5</span><span class="tech">CSS3</span><span class="tech">JavaScript</span></div>
+                    </div>
+                </div>
+
+                <h3 class="group-title" style="margin-top: 3rem;">📚 Aplikasi Belajar & Produktivitas</h3>
+                <div class="project-grid">
+                    <!-- 3. Smart Study -->
+                    <div class="card" onclick="openProjectModal('study')">
+                        <div class="card-tag">📚 APLIKASI BELAJAR</div>
+                        <h3>Smart Study Web</h3>
+                        <p>Timer Pomodoro + daftar tugas untuk membantu fokus belajar.</p>
+                        <div class="star-point">🧩 Timer Pomodoro (25 menit belajar, 5 menit istirahat).</div>
+                        <div class="star-point">✅ Tersimpan di Supabase, bisa diakses dari HP atau laptop.</div>
+                        <div class="tech-stack"><span class="tech">React JS</span><span class="tech">Tailwind CSS</span><span class="tech">Supabase</span></div>
+                    </div>
+                    
+                    <!-- 4. Weather App -->
+                    <div class="card" onclick="openProjectModal('weather')">
+                        <div class="card-tag">☁️ API & PYTHON</div>
+                        <h3>PlanPlan · Weather App Indonesia</h3>
+                        <p>Aplikasi cuaca dengan pilih wilayah Indonesia dan AI assistant.</p>
+                        <div class="star-point">🧩 Ambil data cuaca dari API, pilih provinsi sampai desa.</div>
+                        <div class="star-point">🌤️ Ada AI assistant untuk tanya cuaca.</div>
+                        <div class="tech-stack"><span class="tech">Python</span><span class="tech">Flask</span><span class="tech">API</span></div>
+                    </div>
+                </div>
+
+                <h3 class="group-title" style="margin-top: 3rem;">🏛️ Sistem Komunitas & IoT</h3>
+                <div class="project-grid">
+                    <!-- 5. Library System -->
+                    <div class="card" onclick="openProjectModal('library')">
+                        <div class="card-tag">🏛️ SISTEM KOMUNITAS</div>
+                        <h3>Argasoka Library</h3>
+                        <p>Aplikasi untuk mendata buku, anggota, peminjaman, dan reservasi ruangan.</p>
+                        <div class="star-point">🧩 Tantangan: bikin database relasi antara buku, anggota, peminjaman, dan reservasi.</div>
+                        <div class="star-point">📉 Hasil: peminjaman lebih rapi, buku tidak hilang.</div>
+                        <div class="tech-stack"><span class="tech">PHP</span><span class="tech">MySQL</span><span class="tech">HTML/CSS</span></div>
+                    </div>
+                    
+                    <!-- 6. IoT Watering -->
+                    <div class="card" onclick="openProjectModal('iot')">
+                        <div class="card-tag">🌱 INTERNET OF THINGS</div>
+                        <h3>Sistem Penyiraman Otomatis</h3>
+                        <p>Siram tanaman otomatis kalau tanahnya kering.</p>
+                        <div class="star-point">🧩 Baca sensor kelembaban tanah, kalau kering pompa nyala.</div>
+                        <div class="star-point">💧 Bisa dipantau lewat hp pake Blynk.</div>
+                        <div class="tech-stack"><span class="tech">ESP32</span><span class="tech">Blynk</span><span class="tech">Arduino C++</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CONTACT SECTION -->
+        <div class="section" id="contact">
+            <div class="container" style="text-align: center;">
+                <h2 class="section-title" style="border-left: none; padding-left: 0;">📫 Mari Terhubung</h2>
+                <div class="contact-links">
+                    <a href="https://github.com/Elisaputeri" target="_blank" class="btn btn-outline" id="github-link">🐙 GitHub</a>
+                    <a href="https://www.linkedin.com/in/elisabeth-puteri-15ab243b5/" target="_blank" class="btn btn-outline" id="linkedin-link">🔗 LinkedIn</a>
+                    <a href="mailto:elisabethputeri12@gmail.com" class="btn btn-outline" id="email-link">✉️ Email Saya</a>
+                </div>
+                <p style="margin-top: 2rem; color:#6b7280">📍 Berbasis di Indonesia · Terbuka untuk magang remote/hybrid</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Elisabeth Puteri · Teknik Informatika · Membangun solusi dari web hingga hardware</p>
+        </div>
+    </footer>
+
+    <!-- MODAL POPUP -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <div id="modal-body">
+                <!-- Konten dinamis dimuat di sini -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Link kontak
+        const YOUR_GITHUB = "https://github.com/Elisaputeri";
+        const YOUR_LINKEDIN = "https://www.linkedin.com/in/elisabeth-puteri-sekar-arum/";
+        const YOUR_EMAIL = "mailto:elisabethputeri12@gmail.com";
+        
+        document.getElementById("github-link").href = YOUR_GITHUB;
+        document.getElementById("linkedin-link").href = YOUR_LINKEDIN;
+        document.getElementById("email-link").href = YOUR_EMAIL;
+
+        // Data proyek dengan gambar dari folder gambar/
+        const projectData = {
+            // 1. Web Fashion - Ecommerce
+            ecommerce: {
+                name: "Fashioque · E-commerce Fashion",
+                fullDescription: "Website e-commerce fashion yang dibangun dengan React JS untuk tampilan frontend, Node JS untuk backend API, dan MySQL sebagai database. Pengguna bisa lihat daftar produk, tambah ke keranjang, dan checkout.",
+                challenge: "Membuat halaman produk yang dinamis (ambil data dari database), menyimpan keranjang belanja agar tidak hilang saat halaman di-refresh, dan membuat form checkout yang simpel.",
+                solution: "Menggunakan React JS dengan useState dan useEffect untuk mengambil data dari API Node JS. Keranjang disimpan di localStorage browser. API dibuat dengan Express.js untuk koneksi ke MySQL.",
+                result: "Website fashion yang bisa menampilkan produk dari database, menambah ke keranjang, menghitung total belanja, dan menyimpan data pesanan ke database.",
+                tech: ["React JS", "Node JS", "Express", "MySQL"],
+                images: [
+                    "gambar/fashion_beranda.png",
+                    "gambar/fashion_produk.png",
+                    "gambar/fashion_checkout.png"
+                ]
+            },
+            // 2. Web UMKM
+            msme: {
+                name: "UMKM Desa · KuloSnack",
+                fullDescription: "Website profil dan katalog produk untuk UMKM camilan tradisional KuloSnack di Desa Gombang. Menampilkan produk unggulan seperti Keripik Bonggol Pisang.",
+                challenge: "Jaringan internet di desa masih 2G/3G. Website harus ringan dan tetap bisa dibuka. Pemilik UMKM juga tidak bisa ngoding, jadi harus mudah diupdate.",
+                solution: "Pakai HTML, CSS, dan JavaScript murni tanpa framework berat. Tambahkan tombol WhatsApp biar pelanggan langsung chat pesanan. Ukuran file dibuat sekecil mungkin.",
+                result: "UMKM sekarang punya website yang bisa diakses siapa saja. Pelanggan baru bisa lihat produk dan langsung order lewat WhatsApp.",
+                tech: ["HTML5", "CSS3", "JavaScript", "WhatsApp API"],
+                images: [
+                    "gambar/umkm_beranda.png",
+                    "gambar/umkm_produk.png",
+                    "gambar/umkm_pesan.png"
+                ]
+            },
+            // 3. Smart Study
+            study: {
+                name: "Smart Study Web",
+                fullDescription: "Aplikasi belajar yang bantuin fokus pakai metode Pomodoro (25 menit belajar, 5 menit istirahat) plus sistem deep work, flashcards, dan analytics.",
+                challenge: "Sering kehilangan fokus karena ganti-ganti aplikasi. Butuh sistem yang terintegrasi untuk belajar.",
+                solution: "Bikin timer Pomodoro dengan React JS. Ada sistem autentikasi, manajemen materi, flashcards, dan analytics untuk tracking progress. Data disimpan di Supabase.",
+                result: "Lebih fokus belajar, tugas lebih teratur, dan bisa lihat statistik seperti total waktu belajar dan streak harian.",
+                tech: ["React JS", "Tailwind CSS", "Supabase"],
+                images: [
+                    "gambar/ss_podomoro_timer.png",
+                    "gambar/ss_analytics.png",
+                    "gambar/ss_library.png"
+                ]
+            },
+            // 4. Weather App
+            weather: {
+                name: "PlanPlan · Weather App Indonesia",
+                fullDescription: "Aplikasi cuaca berbasis web dengan pilih wilayah Indonesia (Provinsi, Kabupaten, Kecamatan, Desa) dan AI assistant untuk tanya cuaca.",
+                challenge: "Data cuaca dari API perlu diolah agar user friendly, plus fitur chatbot AI untuk tanya cuaca.",
+                solution: "Integrasi API OpenWeatherMap, sistem pilih wilayah berjenjang (provinsi → kabupaten → kecamatan → desa), dan AI assistant yang bisa jawab pertanyaan tentang cuaca.",
+                result: "User bisa cek cuaca di wilayah spesifik dan tanya asisten tentang rekomendasi cuaca seperti 'bawa payung' atau 'pake jaket'.",
+                tech: ["Python", "Flask", "OpenWeatherMap API", "HTML/CSS/JS"],
+                images: [
+                    "gambar/cuaca_beranda.png",
+                    "gambar/cuaca_kota.png",
+                    "gambar/cuaca_hasil.png"
+                ]
+            },
+            // 5. Library System
+            library: {
+                name: "Argasoka Library",
+                fullDescription: "Sistem manajemen perpustakaan digital untuk manajemen buku, reservasi ruangan, dan peminjaman.",
+                challenge: "Dulu pakai Excel, sering terjadi data ganda, buku hilang, dan tidak ada sistem reservasi ruangan.",
+                solution: "Buat database MySQL dengan tabel buku, anggota, peminjaman, dan reservasi ruangan yang saling terhubung (relasi).",
+                result: "Peminjaman jadi lebih rapi, buku tidak hilang, reservasi ruangan terstruktur, dan laporan mudah diakses.",
+                tech: ["PHP", "MySQL", "HTML/CSS"],
+                images: [
+                    "gambar/perpus_beranda.png",
+                    "gambar/perpus_buku.png",
+                    "gambar/perpus_reserv.png"
+                ]
+            },
+            // 6. IoT Watering System
+            iot: {
+                name: "Sistem Penyiraman Otomatis",
+                fullDescription: "Proyek IoT yang menyiram tanaman otomatis kalau tanahnya kering. Pakai ESP32, sensor kelembaban, dan pompa air.",
+                challenge: "Sensor kelembaban ngasih angka mentah (0-4095). Harus dikalibrasi biar tau kapan tanah kering dan kapan basah.",
+                solution: "Baca nilai sensor, mapping ke persentase (0-100%). Program ESP32: kalau kelembaban < 40%, pompa nyala. Kalau sudah > 70%, pompa mati. Bisa dipantau lewat aplikasi Blynk di HP.",
+                result: "Tanaman tidak perlu disiram manual lagi. Sistem jalan otomatis dan bisa dipantau dari jarak jauh.",
+                tech: ["ESP32", "Arduino C++", "Blynk", "Sensor Kelembaban"],
+                images: ["gambar/iot.jpeg"]  // Kosong, nanti bisa tambah screenshot IoT
+            }
+        };
+
+        // Fungsi untuk membuat HTML gambar-gambar
+        function renderImages(images) {
+            if (!images || images.length === 0) {
+                return '<p class="no-image">📸 Screenshot akan ditambahkan nanti</p>';
+            }
+            
+            let imagesHtml = '<div class="image-gallery">';
+            images.forEach((img, index) => {
+                imagesHtml += `
+                    <div class="gallery-item">
+                        <img src="${img}" alt="Screenshot ${index + 1}" onclick="openImageModal('${img}')">
+                    </div>
+                `;
+            });
+            imagesHtml += '</div>';
+            return imagesHtml;
+        }
+
+        // Fungsi modal proyek utama
+        function openProjectModal(projectId) {
+            const project = projectData[projectId];
+            if (!project) return;
+            
+            const modalBody = document.getElementById('modal-body');
+            modalBody.innerHTML = `
+                <div class="modal-header">
+                    <h2>${project.name}</h2>
+                </div>
+                ${renderImages(project.images)}
+                <div class="modal-section">
+                    <h3>📖 Ringkasan Proyek</h3>
+                    <p>${project.fullDescription}</p>
+                </div>
+                <div class="modal-section">
+                    <h3>🎯 Tantangan</h3>
+                    <p>${project.challenge}</p>
+                </div>
+                <div class="modal-section">
+                    <h3>💡 Solusi</h3>
+                    <p>${project.solution}</p>
+                </div>
+                <div class="modal-section">
+                    <h3>📊 Hasil</h3>
+                    <p>${project.result}</p>
+                </div>
+                <div class="modal-section">
+                    <h3>🛠️ Tech Stack</h3>
+                    <div class="modal-tech">
+                        ${project.tech.map(tech => `<span class="tech-badge">${tech}</span>`).join('')}
+                    </div>
+                </div>
+            `;
+            
+            document.getElementById('projectModal').style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+
+        // Modal untuk melihat gambar lebih besar
+        function openImageModal(imageSrc) {
+            let imageModal = document.getElementById('imageModal');
+            if (!imageModal) {
+                imageModal = document.createElement('div');
+                imageModal.id = 'imageModal';
+                imageModal.className = 'modal image-modal';
+                imageModal.innerHTML = `
+                    <div class="modal-content image-modal-content">
+                        <span class="close-modal" onclick="closeImageModal()">&times;</span>
+                        <img id="fullImage" src="" alt="Full size screenshot">
+                    </div>
+                `;
+                document.body.appendChild(imageModal);
+            }
+            
+            document.getElementById('fullImage').src = imageSrc;
+            imageModal.style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeImageModal() {
+            const imageModal = document.getElementById('imageModal');
+            if (imageModal) {
+                imageModal.style.display = 'none';
+            }
+            document.body.style.overflow = 'auto';
+        }
+
+        function closeModal() {
+            document.getElementById('projectModal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        // Tutup modal saat klik di luar
+        window.onclick = function(event) {
+            const modal = document.getElementById('projectModal');
+            const imageModal = document.getElementById('imageModal');
+            if (event.target === modal) {
+                closeModal();
+            }
+            if (event.target === imageModal) {
+                closeImageModal();
+            }
+        }
+
+        // Tutup modal dengan tombol Escape
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                closeModal();
+                closeImageModal();
+            }
+        });
+    </script>
+</body>
+</html>
